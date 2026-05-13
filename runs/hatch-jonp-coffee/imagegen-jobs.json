@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-05-11T06:46:37.034538+00:00",
+  "run_dir": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\runs\\hatch-jonp-coffee",
+  "primary_generation_skill": "cursor-agent-visual",
+  "jobs": [
+    {
+      "id": "base",
+      "kind": "base-pet",
+      "status": "complete",
+      "prompt_file": "prompts/base-pet.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        }
+      ],
+      "output_path": "decoded/base.png",
+      "depends_on": [],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-base.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "5eb371a00defb77b55de0ad5e6daa790ba5d3e21c2531248d2a277d22f2b3c08",
+      "output_sha256": "5eb371a00defb77b55de0ad5e6daa790ba5d3e21c2531248d2a277d22f2b3c08",
+      "completed_at": "2026-05-11T06:48:23.415535+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      },
+      "canonical_reference_path": "references\\canonical-base.png"
+    },
+    {
+      "id": "idle",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/idle.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/idle.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/idle.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-idle.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "7d7db2f2ff17ecce2a0078dc1f9bd567caa69f42656d95db879213e0dfd531ed",
+      "output_sha256": "7d7db2f2ff17ecce2a0078dc1f9bd567caa69f42656d95db879213e0dfd531ed",
+      "completed_at": "2026-05-11T06:50:22.029751+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "running-right",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/running-right.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/running-right.png",
+          "role": "layout guide for 8 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/running-right.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-running-right.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "d94bab9d07528fcb971ff86a213b552fa793c8573ac6b0fb2ec8cdb328b2f008",
+      "output_sha256": "d94bab9d07528fcb971ff86a213b552fa793c8573ac6b0fb2ec8cdb328b2f008",
+      "completed_at": "2026-05-11T06:50:22.531787+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "running-left",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/running-left.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/running-left.png",
+          "role": "layout guide for 8 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        },
+        {
+          "path": "decoded/running-right.png",
+          "role": "rightward gait reference for leftward row decision"
+        }
+      ],
+      "output_path": "decoded/running-left.png",
+      "depends_on": [
+        "base",
+        "running-right"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base",
+        "running-right"
+      ],
+      "mirror_policy": {
+        "may_derive_from": "running-right",
+        "derivation": "horizontal-mirror",
+        "requires_explicit_approval": true,
+        "fallback_generation_skill": "cursor-agent-visual"
+      },
+      "recording_owner": "parent",
+      "source_path": "decoded\\running-right.png",
+      "source_provenance": "deterministic-mirror",
+      "derived_from": "running-right",
+      "source_sha256": "d94bab9d07528fcb971ff86a213b552fa793c8573ac6b0fb2ec8cdb328b2f008",
+      "output_sha256": "1aecdcb687a05450e429de5b4197947d0420ff0a99a6d329b8b1dd429a4b8274",
+      "completed_at": "2026-05-11T06:54:44.864231+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "format": "PNG"
+      },
+      "mirror_decision": {
+        "approved": true,
+        "approved_at": "2026-05-11T06:54:44.864231+00:00",
+        "note": "Mirror for consistent slot geometry; coffee cup may flip\u2014acceptable for Codex atlas stability."
+      }
+    },
+    {
+      "id": "waving",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/waving.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/waving.png",
+          "role": "layout guide for 4 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/waving.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-waving.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "629c0f5a0e97df3724139e361adb9640d69166b82dc8edaa6bb44939020f3d74",
+      "output_sha256": "629c0f5a0e97df3724139e361adb9640d69166b82dc8edaa6bb44939020f3d74",
+      "completed_at": "2026-05-11T06:54:42.321811+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "jumping",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/jumping.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/jumping.png",
+          "role": "layout guide for 5 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/jumping.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-jumping.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "f2285ec64767a6954961c0c5b7e551a13cb97850fe4a6c4b07f1d62320a20115",
+      "output_sha256": "f2285ec64767a6954961c0c5b7e551a13cb97850fe4a6c4b07f1d62320a20115",
+      "completed_at": "2026-05-11T06:54:42.712274+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "failed",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/failed.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/failed.png",
+          "role": "layout guide for 8 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/failed.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-failed.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "2df0a143da8e940af6fba1ed68dbb0af98ff8e97c30bb5a1989982d236b8c580",
+      "output_sha256": "2df0a143da8e940af6fba1ed68dbb0af98ff8e97c30bb5a1989982d236b8c580",
+      "completed_at": "2026-05-11T06:54:43.104350+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "waiting",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/waiting.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/waiting.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/waiting.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-waiting.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "c6ce14b0ec2f3ce3e52062769044ecad9e22f82e4e66347bf2f3bee91959cdb4",
+      "output_sha256": "c6ce14b0ec2f3ce3e52062769044ecad9e22f82e4e66347bf2f3bee91959cdb4",
+      "completed_at": "2026-05-11T06:54:43.527150+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "running",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/running.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/running.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/running.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-running-work.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "71895c29a43552168b77654f43ef6e176ede064b06b69aaf0ac018075c82cdbb",
+      "output_sha256": "71895c29a43552168b77654f43ef6e176ede064b06b69aaf0ac018075c82cdbb",
+      "completed_at": "2026-05-11T06:54:43.943500+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    },
+    {
+      "id": "review",
+      "kind": "row-strip",
+      "status": "complete",
+      "prompt_file": "prompts/rows/review.md",
+      "input_images": [
+        {
+          "path": "references\\reference-01.png",
+          "role": "pet reference"
+        },
+        {
+          "path": "references/layout-guides/review.png",
+          "role": "layout guide for 6 frame slots; use for spacing only, do not copy guide lines"
+        },
+        {
+          "path": "references/canonical-base.png",
+          "role": "canonical identity reference"
+        },
+        {
+          "path": "decoded/base.png",
+          "role": "approved base pet"
+        }
+      ],
+      "output_path": "decoded/review.png",
+      "depends_on": [
+        "base"
+      ],
+      "generation_skill": "cursor-agent-visual",
+      "requires_grounded_generation": true,
+      "allow_prompt_only_generation": false,
+      "identity_reference_paths": [
+        "references/canonical-base.png",
+        "decoded/base.png"
+      ],
+      "parallelizable_after": [
+        "base"
+      ],
+      "mirror_policy": {},
+      "recording_owner": "parent",
+      "source_path": "C:\\Users\\haitao.niu\\.cursor\\projects\\f-workspace-workspace-2026-05-08-pet-ai\\assets\\coffee-review.png",
+      "source_provenance": "cursor-agent-image",
+      "source_sha256": "edbf800ac4e92d96fde8e1a5ba0e0bc0195821973241c265aa8f6d4ab76588e3",
+      "output_sha256": "edbf800ac4e92d96fde8e1a5ba0e0bc0195821973241c265aa8f6d4ab76588e3",
+      "completed_at": "2026-05-11T06:54:44.312929+00:00",
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "format": "PNG"
+      }
+    }
+  ],
+  "canonical_identity_reference": {
+    "path": "references\\canonical-base.png",
+    "source_job": "base",
+    "sha256": "5eb371a00defb77b55de0ad5e6daa790ba5d3e21c2531248d2a277d22f2b3c08",
+    "metadata": {
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "format": "PNG"
+    }
+  }
+}

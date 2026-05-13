@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "run_dir": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\runs\\hatch-jonp-coffee",
+  "spritesheet": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\runs\\hatch-jonp-coffee\\final\\spritesheet.webp",
+  "validation": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\runs\\hatch-jonp-coffee\\final\\validation.json",
+  "contact_sheet": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\runs\\hatch-jonp-coffee\\qa\\contact-sheet.png",
+  "review": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\runs\\hatch-jonp-coffee\\qa\\review.json",
+  "videos": null,
+  "package": "F:\\workspace\\workspace_2026_05_08\\pet-ai\\.cursor\\pets\\jonp"
+}

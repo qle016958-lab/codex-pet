@@ -1,0 +1,12 @@
+# Optional agent metadata — Cursor primary UX is SKILL.md .
+# Hatch pet assets follow references/codex-pet-contract.md; package under ~/.codex/pets by default.
+
+name: hatch-pet
+metadata:
+  short_description: Cursor workflow for Codex-compatible animated pet spritesheets
+  default_prompt: >-
+    Hatch a Codex-compatible pet: run prepare_pet_run.py under <repo>/.cursor/skills/hatch-pet,
+    generate base and grounded row strips via Cursor image generation (save outputs outside
+    the run folder), ingest each with record_imagegen_result.py --cursor-agent-output,
+    mirror running-left only when derive_running_left_from_running_right.py is appropriate,
+    then finalize_pet_run.py. Default package destination is ~/.codex/pets/<pet-name>/.

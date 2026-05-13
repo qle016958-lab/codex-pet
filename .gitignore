@@ -1,0 +1,67 @@
+# --- Editors & IDEs (local / machine-specific) ---
+
+# JetBrains (IntelliJ, PyCharm, WebStorm, Rider, …)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Visual Studio / VS Code (workspace-local; keep team-shared snippets in repo only if you intend to)
+.vs/
+.vscode/
+*.code-workspace
+
+# Visual Studio user files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Eclipse / ADT
+.project
+.classpath
+.settings/
+.metadata/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+
+# Sublime Text
+*.sublime-workspace
+
+# Vim / Neovim
+*.swp
+*.swo
+*.un~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Zed
+.zed/
+
+# Fleet (JetBrains)
+.fleet/
+
+# Local History (VS Code extension / similar)
+.history/
+
+# --- OS noise often opened alongside editors ---
+
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
